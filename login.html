@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup🤢🤢</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+HU:wght@100..400&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            font-family: "Source Sans 3", sans-serif;
+            color: aliceblue;
+        }
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background-color: black;
+        }
+        .bg_sign {
+            width: 700px;
+            height: 500px;
+            background-image: url(./Tes/🥴Save\ Follow\ 🖌️.jpg);
+            -webkit-mask-image: linear-gradient(to top, transparent 30%, black 70%, black 100%);
+            position: absolute;
+            margin: 50px 800px 410px 100px;
+            transform: rotate(-35deg);
+            z-index: 10;
+        }
+        .card_layer {
+            width: 60%;
+            height: 60%;
+            margin-bottom: 120px;
+            border-radius: 10px;
+            margin-right: 100px;
+        }
+        .card_left {
+            width: 100%;
+            height: 100%;
+            background-image: url(./icon/bg_login.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 20px;
+        }
+        .card_left h1 {
+            text-align: center;
+            font-size: 170px;
+            font-weight: 400;
+            line-height: 110px;
+            letter-spacing: 30px;
+        }
+        .card_left a {
+            margin: 330px 0px 0px 60px;
+            font-size: 20px;
+            line-height: 100px;
+            position: absolute;
+            z-index: 30;
+        }
+        .card_right {
+            width: 35%;
+            height: 68%;
+            position: absolute;
+            border-radius: 10px;
+            margin: 50px -500px 0px 0px;
+        }
+        .login-box {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background-color: transparent;
+            border: 2px solid rgb(255, 255, 255, .5);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(2px);
+        }
+        h2 {
+            font-size: 3rem;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 0px;
+        }
+        .input-box {
+            position: relative;
+            width: 310px;
+            margin: 30px 0;
+            border-bottom: 2px solid #fff;
+        }
+        .input-box label {
+            position: absolute;
+            top: 50%;
+            left: 5px;
+            transform: translateY(-50%);
+            font-size: 1rem;
+            color: #fff;
+            pointer-events: none;
+            transition: .5s;
+        }
+        .input-box input:focus~label {
+            top: -5px;
+        }
+        .input-box input {
+            width: 100%;
+            height: 50px;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            color: #fff;
+            padding: 0 35px 0 5px;
+        }
+        .input-box .icon {
+            position: absolute;
+            right: 8px;
+            color: #fff;
+            font-size: 1.2rem;
+            line-height: 57px;
+        }
+        .remember-forgot {
+            margin: -15px 0 15px;
+            font-size: .9rem;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+        }
+        .remember-forgot label input {
+            margin-right: 3px;
+        }
+        .remember-forgot a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .remember-forgot a:hover {
+            text-decoration: underline;
+        }
+        button{
+            width: 100%;
+            height: 40px;
+            background: #fff;
+            border: none;
+            outline: none;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #000;
+            font-weight: 500;
+            transition: all 0.3s ease-in-out;
+        }
+        button:hover{
+            width: 100%;
+            height: 40px;
+            background: #fff;
+            border: none;
+            outline: none;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #000;
+            font-weight: 500;
+            border: 1px solid rgb(230, 124, 3);
+        /* transform: scale(1.1); */
+            box-shadow: inset 0px 0px 100px 5px black;
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="bg_sign">
+        </div>
+        <div class="card_layer">
+            <div class="card_left">
+                <!-- <h1>SIGN</h1>
+                <h1>UP</h1> -->
+                <a href="./sigin.html">REGISTER</a>
+            </div>
+        </div>
+        <div class="card_right">
+            <div class="login-box">
+        <form action="">
+            <a href="./shoes.html" style="position:absolute; top:10px; right:10px;">
+                <img src="./icon/close_w.svg" 
+            style="width:40px; height:40px; border-radius:50%;">
+            </a>
+            <h2>Login</h2>
+            <div class="input-box">
+                <span class="icon"><ion-icon name="mail-open"></ion-icon>
+</span>
+                <input type="email">
+                <label>Email</label>
+            </div>
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password">
+                <label>Password</label>
+            </div>
+            <div class="remember-forgot">
+                <label><input type="checkbox">Remine me</label>
+                <a href="#">    Forgot Password</a>
+            </div>
+            <button class="submit">Login</button>
+        </form>
+    </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+        </div>
+    </div>
+</body>
+</html>
